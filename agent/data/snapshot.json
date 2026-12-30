@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-30T07:45:28.425Z",
+  "generatedAt": "2026-12-30T19:49:41.238Z",
   "stories": [
     {
       "id": "migros-garanti-2026-12-30",
@@ -77,12 +77,12 @@
           }
         },
         {
-          "campaignId": "migros-015d742e79132634",
+          "campaignId": "migros-9063fbf9236096b3",
           "sourceType": "merchant",
           "sourceSlug": "migros",
-          "headline": "300 TL ve Üzeri Lay’s, Ruffles, Doritos ve Çerezza Siparişine 65 Money Hediye!",
+          "headline": "Money ile Tek Seferde Her 250 TL’lik Doğadan Siparişine 1 Çekiliş Hakkı!",
           "subline": "Migros (kendi sitesi) · marka kampanyası",
-          "url": "https://www.migros.com.tr/300-tl-ve-uzeri-lays-ruffles-doritos-ve-cerezza-siparisine-65-money-hediye-l-bbcd7cb"
+          "url": "https://www.migros.com.tr/money-ile-tek-seferde-her-250-tllik-dogadan-siparisine-1-cekilis-hakki-l-bbcd7cf"
         }
       ],
       "requiredSources": [
@@ -115,7 +115,7 @@
       "id": "migros-is-bankasi-2026-12-30",
       "brandSlug": "migros",
       "brandName": "Migros",
-      "totalBenefitLabel": "3.550 TL puan + 300 TL indirim",
+      "totalBenefitLabel": "3.550 TL puan + 250 TL puan",
       "slides": [
         {
           "campaignId": "is-bankasi-dc9e979b3013d3b2",
@@ -126,12 +126,12 @@
           "url": "https://www.maximum.com.tr/kampanyalar/market-harcamalariniza-maxipuan-firsati"
         },
         {
-          "campaignId": "migros-015d742e79132634",
+          "campaignId": "migros-9063fbf9236096b3",
           "sourceType": "merchant",
           "sourceSlug": "migros",
-          "headline": "300 TL ve Üzeri Lay’s, Ruffles, Doritos ve Çerezza Siparişine 65 Money Hediye!",
+          "headline": "Money ile Tek Seferde Her 250 TL’lik Doğadan Siparişine 1 Çekiliş Hakkı!",
           "subline": "Migros (kendi sitesi) · marka kampanyası",
-          "url": "https://www.migros.com.tr/300-tl-ve-uzeri-lays-ruffles-doritos-ve-cerezza-siparisine-65-money-hediye-l-bbcd7cb"
+          "url": "https://www.migros.com.tr/money-ile-tek-seferde-her-250-tllik-dogadan-siparisine-1-cekilis-hakki-l-bbcd7cf"
         }
       ],
       "requiredSources": [
@@ -142,7 +142,7 @@
       "id": "migros-yapi-kredi-2026-12-30",
       "brandSlug": "migros",
       "brandName": "Migros",
-      "totalBenefitLabel": "150 TL puan + 300 TL indirim",
+      "totalBenefitLabel": "150 TL puan + 250 TL puan",
       "slides": [
         {
           "campaignId": "yapi-kredi-f7cfdbb0440116aa",
@@ -153,12 +153,12 @@
           "url": "https://www.worldcard.com.tr/kampanyalar/migrosta-chippin-uygulamasi-uzerinden-3-farkli-gunde-yapacaginiz-1000-tl-ve-uzeri-aralik-2026"
         },
         {
-          "campaignId": "migros-015d742e79132634",
+          "campaignId": "migros-9063fbf9236096b3",
           "sourceType": "merchant",
           "sourceSlug": "migros",
-          "headline": "300 TL ve Üzeri Lay’s, Ruffles, Doritos ve Çerezza Siparişine 65 Money Hediye!",
+          "headline": "Money ile Tek Seferde Her 250 TL’lik Doğadan Siparişine 1 Çekiliş Hakkı!",
           "subline": "Migros (kendi sitesi) · marka kampanyası",
-          "url": "https://www.migros.com.tr/300-tl-ve-uzeri-lays-ruffles-doritos-ve-cerezza-siparisine-65-money-hediye-l-bbcd7cb"
+          "url": "https://www.migros.com.tr/money-ile-tek-seferde-her-250-tllik-dogadan-siparisine-1-cekilis-hakki-l-bbcd7cf"
         }
       ],
       "requiredSources": [
@@ -178,7 +178,7 @@
       "rewardValue": 1000,
       "rewardUnit": "try",
       "url": "https://www.bonus.com.tr/kampanyalar/migros-market-bonus-kampanyasi",
-      "fetchedAt": "2026-12-29T19:07:48.675Z",
+      "fetchedAt": "2026-12-30T19:48:50.387Z",
       "match": "brand"
     },
     {
@@ -191,20 +191,20 @@
       "rewardValue": 1500,
       "rewardUnit": "try",
       "url": "https://www.bonus.com.tr/kampanyalar/bonus-alisveris-market-kampanyasi",
-      "fetchedAt": "2026-12-29T19:07:48.675Z",
+      "fetchedAt": "2026-12-30T19:48:50.387Z",
       "match": "category"
     },
     {
-      "id": "migros-015d742e79132634",
+      "id": "migros-9063fbf9236096b3",
       "sourceType": "merchant",
       "sourceSlug": "migros",
       "brandSlug": "migros",
-      "title": "300 TL ve Üzeri Lay’s, Ruffles, Doritos ve Çerezza Siparişine 65 Money Hediye!",
-      "rewardType": "discount",
-      "rewardValue": 300,
+      "title": "Money ile Tek Seferde Her 250 TL’lik Doğadan Siparişine 1 Çekiliş Hakkı!",
+      "rewardType": "points",
+      "rewardValue": 250,
       "rewardUnit": "try",
-      "url": "https://www.migros.com.tr/300-tl-ve-uzeri-lays-ruffles-doritos-ve-cerezza-siparisine-65-money-hediye-l-bbcd7cb",
-      "fetchedAt": "2026-12-29T19:17:55.191Z",
+      "url": "https://www.migros.com.tr/money-ile-tek-seferde-her-250-tllik-dogadan-siparisine-1-cekilis-hakki-l-bbcd7cf",
+      "fetchedAt": "2026-12-30T19:49:40.961Z",
       "match": "merchant"
     },
     {
@@ -217,7 +217,7 @@
       "rewardValue": 3550,
       "rewardUnit": "try",
       "url": "https://www.maximum.com.tr/kampanyalar/market-harcamalariniza-maxipuan-firsati",
-      "fetchedAt": "2026-12-29T19:07:52.757Z",
+      "fetchedAt": "2026-12-30T19:48:53.910Z",
       "match": "category"
     },
     {
@@ -231,7 +231,7 @@
       "rewardUnit": "try",
       "url": "https://www.worldcard.com.tr/kampanyalar/migrosta-chippin-uygulamasi-uzerinden-3-farkli-gunde-yapacaginiz-1000-tl-ve-uzeri-aralik-2026",
       "validUntil": "2026-12-31",
-      "fetchedAt": "2026-12-29T19:08:30.515Z",
+      "fetchedAt": "2026-12-30T19:49:32.693Z",
       "match": "brand"
     }
   ],
@@ -240,29 +240,29 @@
       "sourceSlug": "garanti",
       "sourceType": "bank",
       "ok": true,
-      "lastFetchAt": "2026-12-29T19:07:48.692Z",
-      "contentHash": "a9c20381b44cf7c0"
+      "lastFetchAt": "2026-12-30T19:48:50.427Z",
+      "contentHash": "c84fad0f5028c571"
     },
     {
       "sourceSlug": "is-bankasi",
       "sourceType": "bank",
       "ok": true,
-      "lastFetchAt": "2026-12-29T19:07:52.780Z",
-      "contentHash": "9c9c84ca9c3d8715"
+      "lastFetchAt": "2026-12-30T19:48:53.945Z",
+      "contentHash": "7f8326ddb6248c98"
     },
     {
       "sourceSlug": "yapi-kredi",
       "sourceType": "bank",
       "ok": true,
-      "lastFetchAt": "2026-12-29T19:08:30.565Z",
-      "contentHash": "b167bffe42ce33ff"
+      "lastFetchAt": "2026-12-30T19:49:32.753Z",
+      "contentHash": "fb826e587b05dc5b"
     },
     {
       "sourceSlug": "migros",
       "sourceType": "merchant",
       "ok": true,
-      "lastFetchAt": "2026-12-29T19:17:55.191Z",
-      "contentHash": "d1f815f7dec02cf7"
+      "lastFetchAt": "2026-12-30T19:49:40.961Z",
+      "contentHash": "b6ed6ddcc7dd1e0f"
     }
   ]
 }
