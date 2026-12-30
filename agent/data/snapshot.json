@@ -1,0 +1,268 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-30T07:45:28.425Z",
+  "stories": [
+    {
+      "id": "migros-garanti-2026-12-30",
+      "brandSlug": "migros",
+      "brandName": "Migros",
+      "totalBenefitLabel": "10.000 TL'lik tek alışverişte 1.125 TL bonus",
+      "slides": [
+        {
+          "campaignId": "garanti-1ea0d973b39befb3",
+          "sourceType": "bank",
+          "sourceSlug": "garanti",
+          "headline": "Migros'ta 1.000 TL bonus fırsatı!",
+          "subline": "Garanti BBVA Bonus · Migros kampanyası",
+          "url": "https://www.bonus.com.tr/kampanyalar/migros-market-bonus-kampanyasi",
+          "detail": {
+            "participation": "İlk harcamadan önce BonusFlaş uygulamasında \"Hemen Katıl\"a dokun.",
+            "howToEarn": "Migros, 5M Migros, Migros Jet, Macrocenter, Petimo, Mion ve Migros sanal mağazalarında toplam 10.000 TL ve üzeri alışverişte 1.000 TL bonus. Ödeme Garanti BBVA POS'u ile yapılmalı.",
+            "headlineNote": "Kişi başı en fazla 1 kez 1.000 TL. 10.000 TL altındaki alışveriş bonus kazandırmaz.",
+            "singlePurchase": {
+              "minBasketTry": 10000,
+              "rewardTry": 1000
+            },
+            "conditions": [
+              "Garanti BBVA Bonus, Bonus Genç, Flexi ve Money Bonus kartları dahil; sanal ve ek kartlar dahil.",
+              "Taksitli işlemler dahil.",
+              "Sanal Market, Ekstra, Hemen, Macroonline siparişlerinde teslimat en geç 31 Aralık 2026 olmalı.",
+              "Sadece BonusFlaş ile katılım sonrası yapılan alışverişler sayılır.",
+              "İade/iptal edilen tutar hesaba katılmaz."
+            ],
+            "excluded": [
+              "Alkol ve tütün ürünleri",
+              "TL yükleme, elektronik ürünler, dijital oyun kodları",
+              "Migros Toptan ve Migros Yemek",
+              "Moneypay ve POS üzerinden Fast QR işlemleri",
+              "Altın Bonus, Paracard, Bonus Business, Bonus Flexi kartları"
+            ],
+            "period": "23 - 31 Aralık 2026",
+            "rewardValidity": "Bonus 15 Ocak - 15 Şubat 2027 arasında geçerli; kullanılmayan bonus geri alınır."
+          }
+        },
+        {
+          "campaignId": "garanti-b0f2dfc7953ebe0b",
+          "sourceType": "bank",
+          "sourceSlug": "garanti",
+          "headline": "Market alışverişlerinize 1.200 TL, BonusFlaş ile ödemelere 1.500 TL bonus!",
+          "subline": "Garanti BBVA Bonus · market harcaması",
+          "url": "https://www.bonus.com.tr/kampanyalar/bonus-alisveris-market-kampanyasi",
+          "detail": {
+            "participation": "İlk harcamadan önce BonusFlaş'ta \"Hemen Katıl\" ya da KATIL yazıp 3340'a SMS.",
+            "howToEarn": "Market sektöründe tek seferde 2.000 TL ve üzeri her alışverişe 100 TL bonus (toplam 1.200 TL). BonusFlaş ile ödemede alışveriş başına +25 TL daha (toplam 1.500 TL).",
+            "headlineNote": "1.500 TL tek alışverişte verilmez: 12 ayrı alışveriş gerekir. Aynı gün aynı iş yerinde sadece ilk alışveriş sayılır, yani farklı günlerde alışveriş yapmalısın.",
+            "singlePurchase": {
+              "minBasketTry": 2000,
+              "rewardTry": 100,
+              "bonusTry": 25,
+              "bonusCondition": "BonusFlaş ile ödeme (QR, GarantiPay veya mobil temassız)"
+            },
+            "conditions": [
+              "Kişi başı en fazla 1.500 TL bonus.",
+              "Aynı gün aynı iş yerinden yalnızca ilk işlem kampanyaya dahil.",
+              "Fiziki ve sanal POS dahil; internet, MO/TO ve temassız işlemler dahil değil/sınırlı, detay için sayfaya bak.",
+              "Sadece yurt içi harcamalar.",
+              "İade/iptal edilen işlemler dikkate alınmaz.",
+              "Flexi ve Bonus Genç için katılım eşiği 120 TL."
+            ],
+            "excluded": [
+              "Market dışı (gıda dışı) harcamalar",
+              "Düzenli ödeme talimatı, fatura ve vergi ödemeleri",
+              "Bonus kullanımları, dijital cüzdan yüklemeleri",
+              "Altın Bonus, Bonus Flexi, Bonus Business ve Easy kartlar"
+            ],
+            "period": "1 - 31 Aralık 2026",
+            "rewardValidity": "Bonus 3 Ocak - 3 Şubat 2027 arasında geçerli; kullanılmayan bonus 4 Şubat 2027'de geri alınır."
+          }
+        },
+        {
+          "campaignId": "migros-015d742e79132634",
+          "sourceType": "merchant",
+          "sourceSlug": "migros",
+          "headline": "300 TL ve Üzeri Lay’s, Ruffles, Doritos ve Çerezza Siparişine 65 Money Hediye!",
+          "subline": "Migros (kendi sitesi) · marka kampanyası",
+          "url": "https://www.migros.com.tr/300-tl-ve-uzeri-lays-ruffles-doritos-ve-cerezza-siparisine-65-money-hediye-l-bbcd7cb"
+        }
+      ],
+      "requiredSources": [
+        "garanti"
+      ],
+      "singlePurchase": {
+        "basketTry": 10000,
+        "totalTry": 1125,
+        "lines": [
+          {
+            "campaignId": "garanti-1ea0d973b39befb3",
+            "label": "Migros'ta 1.000 TL bonus fırsatı!",
+            "rewardTry": 1000
+          },
+          {
+            "campaignId": "garanti-b0f2dfc7953ebe0b",
+            "label": "Market alışverişlerinize 1.200 TL, BonusFlaş ile ödemelere 1.500 TL bonus!",
+            "rewardTry": 125,
+            "note": "100 TL + 25 TL (BonusFlaş ile ödeme (QR, GarantiPay veya mobil temassız))"
+          }
+        ],
+        "warnings": [
+          "Kişi başı en fazla 1 kez 1.000 TL. 10.000 TL altındaki alışveriş bonus kazandırmaz.",
+          "1.500 TL tek alışverişte verilmez: 12 ayrı alışveriş gerekir. Aynı gün aynı iş yerinde sadece ilk alışveriş sayılır, yani farklı günlerde alışveriş yapmalısın.",
+          "Kampanyaların birlikte geçerli olduğu bankanın şartlarında ayrıca belirtilmemiştir; katılım sayfasından teyit et."
+        ]
+      }
+    },
+    {
+      "id": "migros-is-bankasi-2026-12-30",
+      "brandSlug": "migros",
+      "brandName": "Migros",
+      "totalBenefitLabel": "3.550 TL puan + 300 TL indirim",
+      "slides": [
+        {
+          "campaignId": "is-bankasi-dc9e979b3013d3b2",
+          "sourceType": "bank",
+          "sourceSlug": "is-bankasi",
+          "headline": "Market Alışverişlerinize 3.550 TL'ye varan MaxiPuan!",
+          "subline": "İş Bankası Maximum · market harcaması",
+          "url": "https://www.maximum.com.tr/kampanyalar/market-harcamalariniza-maxipuan-firsati"
+        },
+        {
+          "campaignId": "migros-015d742e79132634",
+          "sourceType": "merchant",
+          "sourceSlug": "migros",
+          "headline": "300 TL ve Üzeri Lay’s, Ruffles, Doritos ve Çerezza Siparişine 65 Money Hediye!",
+          "subline": "Migros (kendi sitesi) · marka kampanyası",
+          "url": "https://www.migros.com.tr/300-tl-ve-uzeri-lays-ruffles-doritos-ve-cerezza-siparisine-65-money-hediye-l-bbcd7cb"
+        }
+      ],
+      "requiredSources": [
+        "is-bankasi"
+      ]
+    },
+    {
+      "id": "migros-yapi-kredi-2026-12-30",
+      "brandSlug": "migros",
+      "brandName": "Migros",
+      "totalBenefitLabel": "150 TL puan + 300 TL indirim",
+      "slides": [
+        {
+          "campaignId": "yapi-kredi-f7cfdbb0440116aa",
+          "sourceType": "bank",
+          "sourceSlug": "yapi-kredi",
+          "headline": "Migros'ta Chippin uygulaması üzerinden 3 farklı günde yapacağınız 1.000 TL ve üzeri alışverişinize Chippin'de geçerli 150 TL Worldpuan!",
+          "subline": "Yapı Kredi World · Migros kampanyası",
+          "url": "https://www.worldcard.com.tr/kampanyalar/migrosta-chippin-uygulamasi-uzerinden-3-farkli-gunde-yapacaginiz-1000-tl-ve-uzeri-aralik-2026"
+        },
+        {
+          "campaignId": "migros-015d742e79132634",
+          "sourceType": "merchant",
+          "sourceSlug": "migros",
+          "headline": "300 TL ve Üzeri Lay’s, Ruffles, Doritos ve Çerezza Siparişine 65 Money Hediye!",
+          "subline": "Migros (kendi sitesi) · marka kampanyası",
+          "url": "https://www.migros.com.tr/300-tl-ve-uzeri-lays-ruffles-doritos-ve-cerezza-siparisine-65-money-hediye-l-bbcd7cb"
+        }
+      ],
+      "requiredSources": [
+        "yapi-kredi"
+      ],
+      "validUntil": "2026-12-31"
+    }
+  ],
+  "campaigns": [
+    {
+      "id": "garanti-1ea0d973b39befb3",
+      "sourceType": "bank",
+      "sourceSlug": "garanti",
+      "brandSlug": "migros",
+      "title": "Migros'ta 1.000 TL bonus fırsatı!",
+      "rewardType": "points",
+      "rewardValue": 1000,
+      "rewardUnit": "try",
+      "url": "https://www.bonus.com.tr/kampanyalar/migros-market-bonus-kampanyasi",
+      "fetchedAt": "2026-12-29T19:07:48.675Z",
+      "match": "brand"
+    },
+    {
+      "id": "garanti-b0f2dfc7953ebe0b",
+      "sourceType": "bank",
+      "sourceSlug": "garanti",
+      "brandSlug": "migros",
+      "title": "Market alışverişlerinize 1.200 TL, BonusFlaş ile ödemelere 1.500 TL bonus!",
+      "rewardType": "points",
+      "rewardValue": 1500,
+      "rewardUnit": "try",
+      "url": "https://www.bonus.com.tr/kampanyalar/bonus-alisveris-market-kampanyasi",
+      "fetchedAt": "2026-12-29T19:07:48.675Z",
+      "match": "category"
+    },
+    {
+      "id": "migros-015d742e79132634",
+      "sourceType": "merchant",
+      "sourceSlug": "migros",
+      "brandSlug": "migros",
+      "title": "300 TL ve Üzeri Lay’s, Ruffles, Doritos ve Çerezza Siparişine 65 Money Hediye!",
+      "rewardType": "discount",
+      "rewardValue": 300,
+      "rewardUnit": "try",
+      "url": "https://www.migros.com.tr/300-tl-ve-uzeri-lays-ruffles-doritos-ve-cerezza-siparisine-65-money-hediye-l-bbcd7cb",
+      "fetchedAt": "2026-12-29T19:17:55.191Z",
+      "match": "merchant"
+    },
+    {
+      "id": "is-bankasi-dc9e979b3013d3b2",
+      "sourceType": "bank",
+      "sourceSlug": "is-bankasi",
+      "brandSlug": "migros",
+      "title": "Market Alışverişlerinize 3.550 TL'ye varan MaxiPuan!",
+      "rewardType": "points",
+      "rewardValue": 3550,
+      "rewardUnit": "try",
+      "url": "https://www.maximum.com.tr/kampanyalar/market-harcamalariniza-maxipuan-firsati",
+      "fetchedAt": "2026-12-29T19:07:52.757Z",
+      "match": "category"
+    },
+    {
+      "id": "yapi-kredi-f7cfdbb0440116aa",
+      "sourceType": "bank",
+      "sourceSlug": "yapi-kredi",
+      "brandSlug": "migros",
+      "title": "Migros'ta Chippin uygulaması üzerinden 3 farklı günde yapacağınız 1.000 TL ve üzeri alışverişinize Chippin'de geçerli 150 TL Worldpuan!",
+      "rewardType": "points",
+      "rewardValue": 150,
+      "rewardUnit": "try",
+      "url": "https://www.worldcard.com.tr/kampanyalar/migrosta-chippin-uygulamasi-uzerinden-3-farkli-gunde-yapacaginiz-1000-tl-ve-uzeri-aralik-2026",
+      "validUntil": "2026-12-31",
+      "fetchedAt": "2026-12-29T19:08:30.515Z",
+      "match": "brand"
+    }
+  ],
+  "sources": [
+    {
+      "sourceSlug": "garanti",
+      "sourceType": "bank",
+      "ok": true,
+      "lastFetchAt": "2026-12-29T19:07:48.692Z",
+      "contentHash": "a9c20381b44cf7c0"
+    },
+    {
+      "sourceSlug": "is-bankasi",
+      "sourceType": "bank",
+      "ok": true,
+      "lastFetchAt": "2026-12-29T19:07:52.780Z",
+      "contentHash": "9c9c84ca9c3d8715"
+    },
+    {
+      "sourceSlug": "yapi-kredi",
+      "sourceType": "bank",
+      "ok": true,
+      "lastFetchAt": "2026-12-29T19:08:30.565Z",
+      "contentHash": "b167bffe42ce33ff"
+    },
+    {
+      "sourceSlug": "migros",
+      "sourceType": "merchant",
+      "ok": true,
+      "lastFetchAt": "2026-12-29T19:17:55.191Z",
+      "contentHash": "d1f815f7dec02cf7"
+    }
+  ]
+}

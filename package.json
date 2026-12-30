@@ -1,0 +1,11 @@
+{
+  "name": "stackcamp",
+  "private": true,
+  "workspaces": ["agent", "shared"],
+  "scripts": {
+    "typecheck": "tsc --noEmit -p agent && tsc --noEmit -p shared"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0"
+  }
+}

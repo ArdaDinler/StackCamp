@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "StackCamp",
+    "slug": "stackcamp",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.stackcamp.app"
+    },
+    "android": {
+      "package": "com.stackcamp.app"
+    },
+    "plugins": [
+      "expo-status-bar"
+    ]
+  }
+}

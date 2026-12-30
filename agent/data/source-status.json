@@ -1,0 +1,30 @@
+{
+  "garanti": {
+    "sourceSlug": "garanti",
+    "sourceType": "bank",
+    "ok": true,
+    "lastFetchAt": "2026-12-29T19:07:48.692Z",
+    "contentHash": "a9c20381b44cf7c0"
+  },
+  "is-bankasi": {
+    "sourceSlug": "is-bankasi",
+    "sourceType": "bank",
+    "ok": true,
+    "lastFetchAt": "2026-12-29T19:07:52.780Z",
+    "contentHash": "9c9c84ca9c3d8715"
+  },
+  "yapi-kredi": {
+    "sourceSlug": "yapi-kredi",
+    "sourceType": "bank",
+    "ok": true,
+    "lastFetchAt": "2026-12-29T19:08:30.565Z",
+    "contentHash": "b167bffe42ce33ff"
+  },
+  "migros": {
+    "sourceSlug": "migros",
+    "sourceType": "merchant",
+    "ok": true,
+    "lastFetchAt": "2026-12-29T19:17:55.191Z",
+    "contentHash": "d1f815f7dec02cf7"
+  }
+}
