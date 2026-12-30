@@ -1,0 +1,80 @@
+name: Daily snapshot
+
+on:
+  schedule:
+    - cron: '30 5 * * *' # 08:30 Türkiye saati, günde 1 kez
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 'Günlük çekim sınırını yoksay (--force)'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-snapshot
+  cancel-in-progress: false
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      DATA_REPO: ArdaDinler/StackCamp-data
+      FORCE: ${{ inputs.force && '--force' || '' }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Install Playwright Chromium
+        run: npx playwright install --with-deps chromium
+
+      # A failing source must never break the snapshot: previous data is kept and the error is recorded.
+      - name: Collect banks
+        run: npm run collect:banks -w agent -- $FORCE
+        continue-on-error: true
+
+      - name: Collect brands
+        run: npm run collect:brand -w agent -- migros $FORCE
+        continue-on-error: true
+
+      - name: Build stories
+        run: npm run build:stories -w agent
+
+      - name: Sanity check snapshot
+        run: node -e "const s=require('./agent/data/snapshot.json');if(!Array.isArray(s.stories)||s.stories.length===0){console.error('empty snapshot');process.exit(1)}console.log('stories:',s.stories.length)"
+
+      - name: Commit data to this repo (history / archive)
+        run: |
+          git config user.name "stackcamp-bot"
+          git config user.email "stackcamp-bot@users.noreply.github.com"
+          git add agent/data
+          if git diff --cached --quiet; then echo "no data changes"; else
+            git commit -m "data: daily snapshot $(date -u +%F)"
+            git push
+          fi
+
+      - name: Publish snapshot to public data repo
+        env:
+          DATA_REPO_TOKEN: ${{ secrets.DATA_REPO_TOKEN }}
+        run: |
+          if [ -z "$DATA_REPO_TOKEN" ]; then echo "::warning::DATA_REPO_TOKEN secret missing, skipping publish"; exit 0; fi
+          git clone --depth 1 "https://x-access-token:${DATA_REPO_TOKEN}@github.com/${DATA_REPO}.git" /tmp/data
+          cp agent/data/snapshot.json /tmp/data/snapshot.json
+          cp agent/data/source-status.json /tmp/data/source-status.json
+          cd /tmp/data
+          git config user.name "stackcamp-bot"
+          git config user.email "stackcamp-bot@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "snapshot unchanged"; else
+            git commit -m "snapshot $(date -u +%F)"
+            git push
+          fi

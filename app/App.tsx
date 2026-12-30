@@ -1,9 +1,9 @@
 import { StatusBar } from 'expo-status-bar';
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Modal, Pressable, SafeAreaView, ScrollView, StyleSheet, Text, View } from 'react-native';
 import type { ComboStory } from '../shared/types';
 import { PosterStory } from './src/PosterStory';
-import { snapshot } from './src/data';
+import { loadSnapshot, snapshot as bundled } from './src/data';
 import { styleFor } from './src/format';
 
 const RING = 76;
@@ -27,7 +27,11 @@ function StoryCircle({ story, seen, onPress }: { story: ComboStory; seen: boolea
 }
 
 export default function App() {
-  const stories = snapshot.stories;
+  const [snap, setSnap] = useState(bundled);
+  useEffect(() => {
+    loadSnapshot().then(setSnap);
+  }, []);
+  const stories = snap.stories;
   const [openId, setOpenId] = useState<string>();
   const [seen, setSeen] = useState<Set<string>>(new Set());
   const open = stories.find((s) => s.id === openId);
