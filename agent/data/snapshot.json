@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-30T23:35:14.734Z",
+  "generatedAt": "2026-12-31T13:24:17.527Z",
   "stories": [
     {
-      "id": "migros-garanti-2026-12-30",
+      "id": "migros-garanti-2026-12-31",
       "brandSlug": "migros",
       "brandName": "Migros",
       "totalBenefitLabel": "10.000 TL'lik tek alışverişte 1.125 TL bonus",
@@ -112,7 +112,7 @@
       }
     },
     {
-      "id": "migros-is-bankasi-2026-12-30",
+      "id": "migros-is-bankasi-2026-12-31",
       "brandSlug": "migros",
       "brandName": "Migros",
       "totalBenefitLabel": "3.550 TL puan + 250 TL puan",
@@ -139,7 +139,7 @@
       ]
     },
     {
-      "id": "migros-yapi-kredi-2026-12-30",
+      "id": "migros-yapi-kredi-2026-12-31",
       "brandSlug": "migros",
       "brandName": "Migros",
       "totalBenefitLabel": "150 TL puan + 250 TL puan",
