@@ -1,21 +1,8 @@
 {
   "brandSlug": "migros",
   "brandName": "Migros",
-  "generatedAt": "2026-12-31T13:24:17.240Z",
+  "generatedAt": "2027-01-01T13:54:40.997Z",
   "campaigns": [
-    {
-      "id": "garanti-1ea0d973b39befb3",
-      "sourceType": "bank",
-      "sourceSlug": "garanti",
-      "brandSlug": "migros",
-      "title": "Migros'ta 1.000 TL bonus fırsatı!",
-      "rewardType": "points",
-      "rewardValue": 1000,
-      "rewardUnit": "try",
-      "url": "https://www.bonus.com.tr/kampanyalar/migros-market-bonus-kampanyasi",
-      "fetchedAt": "2026-12-30T19:48:50.387Z",
-      "match": "brand"
-    },
     {
       "id": "garanti-7342e455c903e86d",
       "sourceType": "bank",
@@ -24,24 +11,24 @@
       "title": "Migros'ta peşin fiyatına 6 aya varan taksit!",
       "rewardType": "discount",
       "url": "https://www.bonus.com.tr/kampanyalar/migros-elektronik-taksit-kampanyalari",
-      "fetchedAt": "2026-12-30T19:48:50.387Z",
+      "fetchedAt": "2027-01-01T13:54:16.620Z",
       "match": "brand"
     },
     {
-      "id": "garanti-b0f2dfc7953ebe0b",
+      "id": "garanti-98ff275849f97586",
       "sourceType": "bank",
       "sourceSlug": "garanti",
       "brandSlug": "migros",
-      "title": "Market alışverişlerinize 1.200 TL, BonusFlaş ile ödemelere 1.500 TL bonus!",
+      "title": "Market alışverişlerinize 1.200 TL,BonusFlaş ile ödemelere 1.500 TL bonus!",
       "rewardType": "points",
       "rewardValue": 1500,
       "rewardUnit": "try",
-      "url": "https://www.bonus.com.tr/kampanyalar/bonus-alisveris-market-kampanyasi",
-      "fetchedAt": "2026-12-30T19:48:50.387Z",
+      "url": "https://www.bonus.com.tr/kampanyalar/bonus-market-alisveris-kampanyasi",
+      "fetchedAt": "2027-01-01T13:54:16.620Z",
       "match": "category"
     },
     {
-      "id": "garanti-495c40f0338c4079",
+      "id": "garanti-0ba470b584ab9129",
       "sourceType": "bank",
       "sourceSlug": "garanti",
       "brandSlug": "migros",
@@ -49,12 +36,12 @@
       "rewardType": "points",
       "rewardValue": 1300,
       "rewardUnit": "try",
-      "url": "https://www.bonus.com.tr/kampanyalar/bonus-alisveris-market-kampanyalari",
-      "fetchedAt": "2026-12-30T19:48:50.387Z",
+      "url": "https://www.bonus.com.tr/kampanyalar/bonus-market-alisveris-kampanyalari",
+      "fetchedAt": "2027-01-01T13:54:16.620Z",
       "match": "category"
     },
     {
-      "id": "garanti-efd3da0e4b7e6004",
+      "id": "garanti-99d7915db65eb8f4",
       "sourceType": "bank",
       "sourceSlug": "garanti",
       "brandSlug": "migros",
@@ -62,8 +49,8 @@
       "rewardType": "points",
       "rewardValue": 1100,
       "rewardUnit": "try",
-      "url": "https://www.bonus.com.tr/kampanyalar/bonus-alisveris-market-kampanya",
-      "fetchedAt": "2026-12-30T19:48:50.387Z",
+      "url": "https://www.bonus.com.tr/kampanyalar/bonus-market-alisveris-kampanya",
+      "fetchedAt": "2027-01-01T13:54:16.620Z",
       "match": "category"
     },
     {
@@ -71,12 +58,12 @@
       "sourceType": "bank",
       "sourceSlug": "is-bankasi",
       "brandSlug": "migros",
-      "title": "Market Alışverişlerinize 3.550 TL'ye varan MaxiPuan!",
+      "title": "Market Alışverişlerinize 3.500 TL'ye varan MaxiPuan!",
       "rewardType": "points",
-      "rewardValue": 3550,
+      "rewardValue": 3500,
       "rewardUnit": "try",
       "url": "https://www.maximum.com.tr/kampanyalar/market-harcamalariniza-maxipuan-firsati",
-      "fetchedAt": "2026-12-30T19:48:53.910Z",
+      "fetchedAt": "2027-01-01T13:54:24.869Z",
       "match": "category"
     },
     {
@@ -89,7 +76,7 @@
       "rewardValue": 1500,
       "rewardUnit": "try",
       "url": "https://www.maximum.com.tr/kampanyalar/maximum-kartinizla-market-alisverislerinize-maxipuan-hediye",
-      "fetchedAt": "2026-12-30T19:48:53.910Z",
+      "fetchedAt": "2027-01-01T13:54:24.869Z",
       "match": "category"
     },
     {
@@ -97,27 +84,13 @@
       "sourceType": "bank",
       "sourceSlug": "is-bankasi",
       "brandSlug": "migros",
-      "title": "15.000 TL ve Üzeri Market Alışverişinize 1.300 TL'ye Varan MaxiPuan!",
+      "title": "15.000 TL ve Üzeri Market Alışverişinize 1.250 TL'ye Varan MaxiPuan!",
       "rewardType": "points",
-      "rewardValue": 1300,
+      "rewardValue": 1250,
       "rewardUnit": "try",
       "url": "https://www.maximum.com.tr/kampanyalar/market-alisverisinize-maxipuan",
-      "fetchedAt": "2026-12-30T19:48:53.910Z",
+      "fetchedAt": "2027-01-01T13:54:24.869Z",
       "match": "category"
-    },
-    {
-      "id": "yapi-kredi-f7cfdbb0440116aa",
-      "sourceType": "bank",
-      "sourceSlug": "yapi-kredi",
-      "brandSlug": "migros",
-      "title": "Migros'ta Chippin uygulaması üzerinden 3 farklı günde yapacağınız 1.000 TL ve üzeri alışverişinize Chippin'de geçerli 150 TL Worldpuan!",
-      "rewardType": "points",
-      "rewardValue": 150,
-      "rewardUnit": "try",
-      "url": "https://www.worldcard.com.tr/kampanyalar/migrosta-chippin-uygulamasi-uzerinden-3-farkli-gunde-yapacaginiz-1000-tl-ve-uzeri-aralik-2026",
-      "validUntil": "2026-12-31",
-      "fetchedAt": "2026-12-30T19:49:32.693Z",
-      "match": "brand"
     },
     {
       "id": "migros-4faa89983b4d75ba",
@@ -127,7 +100,20 @@
       "title": "ŞANSLI SAATLER",
       "rewardType": "discount",
       "url": "https://www.migros.com.tr/migros-sanal-markete-ozel-sansli-saatler-l-33d2357",
-      "fetchedAt": "2026-12-30T19:49:40.961Z",
+      "fetchedAt": "2027-01-01T13:54:40.996Z",
+      "match": "merchant"
+    },
+    {
+      "id": "migros-82fcbc37a89ae3f5",
+      "sourceType": "merchant",
+      "sourceSlug": "migros",
+      "brandSlug": "migros",
+      "title": "Portakal Naturel 29,95 TL Kg Yerli Kabuklu Ceviz 299,95 TL Kg",
+      "rewardType": "discount",
+      "rewardValue": 95,
+      "rewardUnit": "try",
+      "url": "https://www.migros.com.tr/portakal-naturel-2995-tl-kg-yerli-kabuklu-ceviz-29995-tl-kg-l-bbcda23",
+      "fetchedAt": "2027-01-01T13:54:40.996Z",
       "match": "merchant"
     },
     {
@@ -138,7 +124,7 @@
       "title": "YAYLA HAZIR YEMEK Ürünleri!",
       "rewardType": "discount",
       "url": "https://www.migros.com.tr/yayla-hazir-yemek-urunleri-l-bbcda00",
-      "fetchedAt": "2026-12-30T19:49:40.961Z",
+      "fetchedAt": "2027-01-01T13:54:40.996Z",
       "match": "merchant"
     },
     {
@@ -149,7 +135,7 @@
       "title": "Meze Ürünleri!",
       "rewardType": "discount",
       "url": "https://www.migros.com.tr/meze-urunleri-l-bbcd994",
-      "fetchedAt": "2026-12-30T19:49:40.961Z",
+      "fetchedAt": "2027-01-01T13:54:40.996Z",
       "match": "merchant"
     },
     {
@@ -160,29 +146,7 @@
       "title": "Seçili Yılbaşı Çikolatalarında Aynı Üründen 2 Al 1 Öde",
       "rewardType": "discount",
       "url": "https://www.migros.com.tr/secili-yilbasi-cikolatalarinda-ayni-urunden-2-al-1-ode-l-bbcd9d6",
-      "fetchedAt": "2026-12-30T19:49:40.961Z",
-      "match": "merchant"
-    },
-    {
-      "id": "migros-17b24c571d6117cb",
-      "sourceType": "merchant",
-      "sourceSlug": "migros",
-      "brandSlug": "migros",
-      "title": "Sabunlarda Aynı Üründen 2 Al 1 Öde",
-      "rewardType": "discount",
-      "url": "https://www.migros.com.tr/sabunlarda-ayni-urunden-2-al-1-ode-l-bbcd9c1",
-      "fetchedAt": "2026-12-30T19:49:40.961Z",
-      "match": "merchant"
-    },
-    {
-      "id": "migros-8d99a6f76e2990ac",
-      "sourceType": "merchant",
-      "sourceSlug": "migros",
-      "brandSlug": "migros",
-      "title": "Son Fırsatlar!",
-      "rewardType": "discount",
-      "url": "https://www.migros.com.tr/son-firsatlar-l-bbcd900",
-      "fetchedAt": "2026-12-30T19:49:40.961Z",
+      "fetchedAt": "2027-01-01T13:54:40.996Z",
       "match": "merchant"
     },
     {
@@ -193,7 +157,7 @@
       "title": "FİDE Ürünleri!",
       "rewardType": "discount",
       "url": "https://www.migros.com.tr/fide-urunleri-l-bbcd968",
-      "fetchedAt": "2026-12-30T19:49:40.961Z",
+      "fetchedAt": "2027-01-01T13:54:40.996Z",
       "match": "merchant"
     },
     {
@@ -204,42 +168,7 @@
       "title": "SÜTAŞ Ürünleri!",
       "rewardType": "discount",
       "url": "https://www.migros.com.tr/sutas-urunleri-l-bbcd96b",
-      "fetchedAt": "2026-12-30T19:49:40.961Z",
-      "match": "merchant"
-    },
-    {
-      "id": "migros-94b180b644b2ad38",
-      "sourceType": "merchant",
-      "sourceSlug": "migros",
-      "brandSlug": "migros",
-      "title": "Deniz Balıklarında %25 İndirim",
-      "rewardType": "discount",
-      "rewardValue": 25,
-      "rewardUnit": "percent",
-      "url": "https://www.migros.com.tr/deniz-baliklarinda-25-indirim-l-bbcd96f",
-      "fetchedAt": "2026-12-30T19:49:40.961Z",
-      "match": "merchant"
-    },
-    {
-      "id": "migros-aaa7fe3b4f7eabac",
-      "sourceType": "merchant",
-      "sourceSlug": "migros",
-      "brandSlug": "migros",
-      "title": "Çamaşır Suyu Günleri!",
-      "rewardType": "discount",
-      "url": "https://www.migros.com.tr/camasir-suyu-gunleri-l-bbcd924",
-      "fetchedAt": "2026-12-30T19:49:40.961Z",
-      "match": "merchant"
-    },
-    {
-      "id": "migros-a1f6c0055c12ddb3",
-      "sourceType": "merchant",
-      "sourceSlug": "migros",
-      "brandSlug": "migros",
-      "title": "BANVİT Ürünleri!",
-      "rewardType": "discount",
-      "url": "https://www.migros.com.tr/banvit-urunleri-l-bbcd923",
-      "fetchedAt": "2026-12-30T19:49:40.961Z",
+      "fetchedAt": "2027-01-01T13:54:40.996Z",
       "match": "merchant"
     },
     {
@@ -250,7 +179,7 @@
       "title": "GÖNEN DAMAK Ürünleri!",
       "rewardType": "discount",
       "url": "https://www.migros.com.tr/gonen-damak-urunleri-l-bbcd913",
-      "fetchedAt": "2026-12-30T19:49:40.961Z",
+      "fetchedAt": "2027-01-01T13:54:40.996Z",
       "match": "merchant"
     },
     {
@@ -261,18 +190,7 @@
       "title": "Superfresh Ürünleri!",
       "rewardType": "discount",
       "url": "https://www.migros.com.tr/superfresh-urunleri-l-bbcd912",
-      "fetchedAt": "2026-12-30T19:49:40.961Z",
-      "match": "merchant"
-    },
-    {
-      "id": "migros-8ff122f41cddcee0",
-      "sourceType": "merchant",
-      "sourceSlug": "migros",
-      "brandSlug": "migros",
-      "title": "DEODORANTLARDA 2 AL 1 ÖDE",
-      "rewardType": "discount",
-      "url": "https://www.migros.com.tr/deodorantlarda-2-al-1-ode-l-bbcd8c9",
-      "fetchedAt": "2026-12-30T19:49:40.961Z",
+      "fetchedAt": "2027-01-01T13:54:40.996Z",
       "match": "merchant"
     },
     {
@@ -283,18 +201,18 @@
       "title": "TAZEDEM ORÇAY Ürünleri!",
       "rewardType": "discount",
       "url": "https://www.migros.com.tr/tazedem-orcay-urunleri-l-bbcd8f0",
-      "fetchedAt": "2026-12-30T19:49:40.961Z",
+      "fetchedAt": "2027-01-01T13:54:40.996Z",
       "match": "merchant"
     },
     {
-      "id": "migros-4a9451b636198245",
+      "id": "migros-af333d3e6132245e",
       "sourceType": "merchant",
       "sourceSlug": "migros",
       "brandSlug": "migros",
       "title": "Seç Al Fırsatları",
       "rewardType": "discount",
-      "url": "https://www.migros.com.tr/sec-al-firsatlari-l-bbcd8df",
-      "fetchedAt": "2026-12-30T19:49:40.961Z",
+      "url": "https://www.migros.com.tr/sec-al-firsatlari-l-bbcd8de",
+      "fetchedAt": "2027-01-01T13:54:40.996Z",
       "match": "merchant"
     },
     {
@@ -305,18 +223,7 @@
       "title": "GURMEPACK ÜRÜNLERİNDE 2 AL 1 ÖDE",
       "rewardType": "discount",
       "url": "https://www.migros.com.tr/gurmepack-urunlerinde-2-al-1-ode-l-bbcd8d3",
-      "fetchedAt": "2026-12-30T19:49:40.961Z",
-      "match": "merchant"
-    },
-    {
-      "id": "migros-834ee27d4330531c",
-      "sourceType": "merchant",
-      "sourceSlug": "migros",
-      "brandSlug": "migros",
-      "title": "Prezervatiflerde Aynı Üründen 2 AL 1 ÖDE",
-      "rewardType": "discount",
-      "url": "https://www.migros.com.tr/prezervatiflerde-ayni-urunden-2-al-1-ode-l-bbcd8c5",
-      "fetchedAt": "2026-12-30T19:49:40.961Z",
+      "fetchedAt": "2027-01-01T13:54:40.996Z",
       "match": "merchant"
     },
     {
@@ -327,7 +234,7 @@
       "title": "Humm Ürünleri!",
       "rewardType": "discount",
       "url": "https://www.migros.com.tr/humm-urunleri-l-bbcd8ae",
-      "fetchedAt": "2026-12-30T19:49:40.961Z",
+      "fetchedAt": "2027-01-01T13:54:40.996Z",
       "match": "merchant"
     },
     {
@@ -340,7 +247,7 @@
       "rewardValue": 65,
       "rewardUnit": "try",
       "url": "https://www.migros.com.tr/300-tl-ve-uzeri-lays-ruffles-doritos-ve-cerezza-siparisine-65-money-hediye-l-bbcd7cb",
-      "fetchedAt": "2026-12-30T19:49:40.961Z",
+      "fetchedAt": "2027-01-01T13:54:40.996Z",
       "match": "merchant"
     },
     {
@@ -351,7 +258,7 @@
       "title": "FERSAN Ürünleri!",
       "rewardType": "discount",
       "url": "https://www.migros.com.tr/fersan-urunleri-l-bbcd898",
-      "fetchedAt": "2026-12-30T19:49:40.961Z",
+      "fetchedAt": "2027-01-01T13:54:40.996Z",
       "match": "merchant"
     },
     {
@@ -362,7 +269,7 @@
       "title": "Ürünleri Keşfet!",
       "rewardType": "discount",
       "url": "https://www.migros.com.tr/urunleri-kesfet-l-bbcd81f",
-      "fetchedAt": "2026-12-30T19:49:40.961Z",
+      "fetchedAt": "2027-01-01T13:54:40.996Z",
       "match": "merchant"
     },
     {
@@ -373,7 +280,7 @@
       "title": "Aldım Bitti! ⌛",
       "rewardType": "discount",
       "url": "https://www.migros.com.tr/aldim-bitti-l-bbcd80b",
-      "fetchedAt": "2026-12-30T19:49:40.961Z",
+      "fetchedAt": "2027-01-01T13:54:40.996Z",
       "match": "merchant"
     },
     {
@@ -384,7 +291,7 @@
       "title": "Reis Ürünleri!",
       "rewardType": "discount",
       "url": "https://www.migros.com.tr/reis-urunleri-l-bbcd7f9",
-      "fetchedAt": "2026-12-30T19:49:40.961Z",
+      "fetchedAt": "2027-01-01T13:54:40.996Z",
       "match": "merchant"
     },
     {
@@ -395,7 +302,7 @@
       "title": "KÜHNE Ürünleri!",
       "rewardType": "discount",
       "url": "https://www.migros.com.tr/kuhne-urunleri-l-bbcd7f8",
-      "fetchedAt": "2026-12-30T19:49:40.961Z",
+      "fetchedAt": "2027-01-01T13:54:40.996Z",
       "match": "merchant"
     },
     {
@@ -406,7 +313,7 @@
       "title": "Tazedem Orçay Ürünleri!",
       "rewardType": "discount",
       "url": "https://www.migros.com.tr/tazedem-orcay-urunleri-l-bbcd7e5",
-      "fetchedAt": "2026-12-30T19:49:40.961Z",
+      "fetchedAt": "2027-01-01T13:54:40.996Z",
       "match": "merchant"
     },
     {
@@ -419,7 +326,7 @@
       "rewardValue": 250,
       "rewardUnit": "try",
       "url": "https://www.migros.com.tr/money-ile-tek-seferde-her-250-tllik-dogadan-siparisine-1-cekilis-hakki-l-bbcd7cf",
-      "fetchedAt": "2026-12-30T19:49:40.961Z",
+      "fetchedAt": "2027-01-01T13:54:40.996Z",
       "match": "merchant"
     },
     {
@@ -432,18 +339,7 @@
       "rewardValue": 75,
       "rewardUnit": "try",
       "url": "https://www.migros.com.tr/300-tl-ve-uzeri-ulker-cokokrem-siparisine-75-money-hediye-l-bbcd7c9",
-      "fetchedAt": "2026-12-30T19:49:40.961Z",
-      "match": "merchant"
-    },
-    {
-      "id": "migros-f706920cf3fda2a1",
-      "sourceType": "merchant",
-      "sourceSlug": "migros",
-      "brandSlug": "migros",
-      "title": "Duracell Ürünleri!",
-      "rewardType": "discount",
-      "url": "https://www.migros.com.tr/duracell-urunleri-l-bbcd7c5",
-      "fetchedAt": "2026-12-30T19:49:40.961Z",
+      "fetchedAt": "2027-01-01T13:54:40.996Z",
       "match": "merchant"
     },
     {
@@ -454,7 +350,7 @@
       "title": "Tat Ürünleri!",
       "rewardType": "discount",
       "url": "https://www.migros.com.tr/tat-urunleri-l-bbcd78d",
-      "fetchedAt": "2026-12-30T19:49:40.961Z",
+      "fetchedAt": "2027-01-01T13:54:40.996Z",
       "match": "merchant"
     },
     {
@@ -465,29 +361,7 @@
       "title": "BAĞDAT Ürünleri!",
       "rewardType": "discount",
       "url": "https://www.migros.com.tr/bagdat-urunleri-l-bbcd765",
-      "fetchedAt": "2026-12-30T19:49:40.961Z",
-      "match": "merchant"
-    },
-    {
-      "id": "migros-a22e55049b724700",
-      "sourceType": "merchant",
-      "sourceSlug": "migros",
-      "brandSlug": "migros",
-      "title": "Kent Ürünleri!",
-      "rewardType": "discount",
-      "url": "https://www.migros.com.tr/kent-urunleri-l-bbcd71f",
-      "fetchedAt": "2026-12-30T19:49:40.961Z",
-      "match": "merchant"
-    },
-    {
-      "id": "migros-e5d7ef5a357f44ac",
-      "sourceType": "merchant",
-      "sourceSlug": "migros",
-      "brandSlug": "migros",
-      "title": "Yılbaşı Çikolataları",
-      "rewardType": "discount",
-      "url": "https://www.migros.com.tr/yilbasi-cikolatalari-l-bbcd6cd",
-      "fetchedAt": "2026-12-30T19:49:40.961Z",
+      "fetchedAt": "2027-01-01T13:54:40.996Z",
       "match": "merchant"
     },
     {
@@ -498,18 +372,7 @@
       "title": "BEPANTHOL Ürünleri!",
       "rewardType": "discount",
       "url": "https://www.migros.com.tr/bepanthol-urunleri-l-bbcd6f7",
-      "fetchedAt": "2026-12-30T19:49:40.961Z",
-      "match": "merchant"
-    },
-    {
-      "id": "migros-0f119581c32873b7",
-      "sourceType": "merchant",
-      "sourceSlug": "migros",
-      "brandSlug": "migros",
-      "title": "Yılbaşı Sepetleri Migros Sanal Market'te",
-      "rewardType": "discount",
-      "url": "https://www.migros.com.tr/yilbasi-sepetleri-migros-sanal-markette-l-bbcd544",
-      "fetchedAt": "2026-12-30T19:49:40.961Z",
+      "fetchedAt": "2027-01-01T13:54:40.996Z",
       "match": "merchant"
     },
     {
@@ -520,7 +383,7 @@
       "title": "Çoklu Al, Hesaplı Al",
       "rewardType": "discount",
       "url": "https://www.migros.com.tr/coklu-al-hesapli-al-l-b99a8b7",
-      "fetchedAt": "2026-12-30T19:49:40.961Z",
+      "fetchedAt": "2027-01-01T13:54:40.996Z",
       "match": "merchant"
     }
   ]
