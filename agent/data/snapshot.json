@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-02T10:51:08.079Z",
+  "generatedAt": "2027-01-02T10:58:56.372Z",
   "stories": [
     {
       "id": "migros-garanti-2027-01-02",
@@ -74,7 +74,7 @@
       "title": "Migros'ta peşin fiyatına 6 aya varan taksit!",
       "rewardType": "discount",
       "url": "https://www.bonus.com.tr/kampanyalar/migros-elektronik-taksit-kampanyalari",
-      "fetchedAt": "2027-01-02T05:34:15.231Z",
+      "fetchedAt": "2027-01-02T10:58:23.716Z",
       "match": "brand"
     },
     {
@@ -87,7 +87,7 @@
       "rewardValue": 1500,
       "rewardUnit": "try",
       "url": "https://www.bonus.com.tr/kampanyalar/bonus-market-alisveris-kampanyasi",
-      "fetchedAt": "2027-01-02T05:34:15.231Z",
+      "fetchedAt": "2027-01-02T10:58:23.716Z",
       "match": "category"
     },
     {
@@ -100,7 +100,7 @@
       "rewardValue": 250,
       "rewardUnit": "try",
       "url": "https://www.migros.com.tr/money-ile-tek-seferde-her-250-tllik-dogadan-siparisine-1-cekilis-hakki-l-bbcd7cf",
-      "fetchedAt": "2027-01-02T05:51:32.071Z",
+      "fetchedAt": "2027-01-02T10:58:55.970Z",
       "match": "merchant"
     },
     {
@@ -113,7 +113,7 @@
       "rewardValue": 3500,
       "rewardUnit": "try",
       "url": "https://www.maximum.com.tr/kampanyalar/market-harcamalariniza-maxipuan-firsati",
-      "fetchedAt": "2027-01-02T05:34:27.327Z",
+      "fetchedAt": "2027-01-02T10:58:34.798Z",
       "match": "category"
     }
   ],
@@ -122,28 +122,28 @@
       "sourceSlug": "garanti",
       "sourceType": "bank",
       "ok": true,
-      "lastFetchAt": "2027-01-02T05:34:15.249Z",
+      "lastFetchAt": "2027-01-02T10:58:23.739Z",
       "contentHash": "111caf772958162f"
     },
     {
       "sourceSlug": "is-bankasi",
       "sourceType": "bank",
       "ok": true,
-      "lastFetchAt": "2027-01-02T05:34:28.277Z",
+      "lastFetchAt": "2027-01-02T10:58:34.808Z",
       "contentHash": "0512efd4dc6d9784"
     },
     {
       "sourceSlug": "yapi-kredi",
       "sourceType": "bank",
       "ok": true,
-      "lastFetchAt": "2027-01-02T10:51:07.172Z",
+      "lastFetchAt": "2027-01-02T10:58:47.365Z",
       "contentHash": "a4b970759cf4acfe"
     },
     {
       "sourceSlug": "migros",
       "sourceType": "merchant",
       "ok": true,
-      "lastFetchAt": "2027-01-02T05:51:32.071Z",
+      "lastFetchAt": "2027-01-02T10:58:55.970Z",
       "contentHash": "3a4d3a8ca75a92c0"
     }
   ]
