@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T13:54:41.381Z",
+  "generatedAt": "2027-01-02T10:51:08.079Z",
   "stories": [
     {
-      "id": "migros-garanti-2027-01-01",
+      "id": "migros-garanti-2027-01-02",
       "brandSlug": "migros",
       "brandName": "Migros",
       "totalBenefitLabel": "1.500 TL puan + 250 TL puan",
@@ -38,7 +38,7 @@
       ]
     },
     {
-      "id": "migros-is-bankasi-2027-01-01",
+      "id": "migros-is-bankasi-2027-01-02",
       "brandSlug": "migros",
       "brandName": "Migros",
       "totalBenefitLabel": "3.500 TL puan + 250 TL puan",
@@ -74,7 +74,7 @@
       "title": "Migros'ta peşin fiyatına 6 aya varan taksit!",
       "rewardType": "discount",
       "url": "https://www.bonus.com.tr/kampanyalar/migros-elektronik-taksit-kampanyalari",
-      "fetchedAt": "2027-01-01T13:54:16.620Z",
+      "fetchedAt": "2027-01-02T05:34:15.231Z",
       "match": "brand"
     },
     {
@@ -87,7 +87,7 @@
       "rewardValue": 1500,
       "rewardUnit": "try",
       "url": "https://www.bonus.com.tr/kampanyalar/bonus-market-alisveris-kampanyasi",
-      "fetchedAt": "2027-01-01T13:54:16.620Z",
+      "fetchedAt": "2027-01-02T05:34:15.231Z",
       "match": "category"
     },
     {
@@ -100,7 +100,7 @@
       "rewardValue": 250,
       "rewardUnit": "try",
       "url": "https://www.migros.com.tr/money-ile-tek-seferde-her-250-tllik-dogadan-siparisine-1-cekilis-hakki-l-bbcd7cf",
-      "fetchedAt": "2027-01-01T13:54:40.996Z",
+      "fetchedAt": "2027-01-02T05:51:32.071Z",
       "match": "merchant"
     },
     {
@@ -113,7 +113,7 @@
       "rewardValue": 3500,
       "rewardUnit": "try",
       "url": "https://www.maximum.com.tr/kampanyalar/market-harcamalariniza-maxipuan-firsati",
-      "fetchedAt": "2027-01-01T13:54:24.869Z",
+      "fetchedAt": "2027-01-02T05:34:27.327Z",
       "match": "category"
     }
   ],
@@ -122,29 +122,29 @@
       "sourceSlug": "garanti",
       "sourceType": "bank",
       "ok": true,
-      "lastFetchAt": "2027-01-01T13:54:16.654Z",
+      "lastFetchAt": "2027-01-02T05:34:15.249Z",
       "contentHash": "111caf772958162f"
     },
     {
       "sourceSlug": "is-bankasi",
       "sourceType": "bank",
       "ok": true,
-      "lastFetchAt": "2027-01-01T13:54:24.890Z",
-      "contentHash": "095bb5158012c16b"
+      "lastFetchAt": "2027-01-02T05:34:28.277Z",
+      "contentHash": "0512efd4dc6d9784"
     },
     {
       "sourceSlug": "yapi-kredi",
       "sourceType": "bank",
       "ok": true,
-      "lastFetchAt": "2027-01-01T13:54:31.930Z",
-      "contentHash": "614939b0d800cf42"
+      "lastFetchAt": "2027-01-02T10:51:07.172Z",
+      "contentHash": "a4b970759cf4acfe"
     },
     {
       "sourceSlug": "migros",
       "sourceType": "merchant",
       "ok": true,
-      "lastFetchAt": "2027-01-01T13:54:40.996Z",
-      "contentHash": "23cf37b9ec7650bf"
+      "lastFetchAt": "2027-01-02T05:51:32.071Z",
+      "contentHash": "3a4d3a8ca75a92c0"
     }
   ]
 }
